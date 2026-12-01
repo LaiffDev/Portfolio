@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0c0e12">
+    <meta name="description" content="Latiff Mohammed is a software developer building thoughtful web applications and cloud-ready experiences.">
+    <title>Latiff Mohammed — Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body class="font-sans text-ink antialiased">
+    <header class="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-night/80 backdrop-blur-xl">
+      <nav class="mx-auto flex h-[72px] max-w-6xl items-center justify-between px-5 sm:px-8" aria-label="Main navigation">
+        <a class="flex items-center gap-3 text-sm font-semibold tracking-wide text-ink" href="#home" aria-label="Latiff Mohammed, home">
+          <span class="grid size-9 place-items-center rounded-xl border border-accent/25 bg-accent/10 font-mono text-accent">LM</span>
+          <span>LATIFF<span class="text-muted">.DEV</span></span>
+        </a>
+        <button id="menu-toggle" class="grid size-10 place-items-center rounded-lg border border-line text-ink md:hidden" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open navigation menu">
+          <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div id="site-menu" class="absolute inset-x-0 top-[72px] hidden flex-col gap-1 border-b border-line bg-night px-5 py-5 md:static md:flex md:flex-row md:items-center md:gap-8 md:border-0 md:bg-transparent md:p-0">
+          <a class="menu-link py-2 text-sm text-muted transition hover:text-ink" href="#about">About</a>
+          <a class="menu-link py-2 text-sm text-muted transition hover:text-ink" href="#experience">Experience</a>
+          <a class="menu-link py-2 text-sm text-muted transition hover:text-ink" href="#skills">Skills</a>
+          <a class="menu-link mt-2 inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-night transition hover:bg-white md:mt-0" href="#contact">
+            Let’s talk <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="relative isolate overflow-hidden px-5 pb-24 pt-36 sm:px-8 sm:pb-32 sm:pt-44">
+        <div class="grid-pattern pointer-events-none absolute inset-x-0 top-0 -z-10 h-[680px]"></div>
+        <div class="orb pointer-events-none absolute -right-36 top-24 -z-10 size-[520px]"></div>
+        <div class="mx-auto max-w-6xl">
+          <div class="grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20">
+            <div class="reveal">
+              <div class="mb-8 inline-flex items-center gap-2.5 rounded-full border border-line bg-panel/80 px-3.5 py-2 text-xs text-muted">
+                <span class="relative flex size-2">
+                  <span class="absolute inline-flex size-full animate-ping rounded-full bg-accent opacity-50"></span>
+                  <span class="relative inline-flex size-2 rounded-full bg-accent"></span>
+                </span>
+                SOFTWARE DEVELOPER <span class="text-line">/</span> UDINE, ITALY
+              </div>
+              <h1 class="max-w-3xl text-5xl font-semibold leading-[1.08] tracking-[-0.055em] sm:text-6xl lg:text-[76px]">
+                I build web<br class="hidden sm:block"> experiences that<br class="hidden sm:block">
+                <span class="text-accent">move work forward.</span>
+              </h1>
+              <p class="mt-7 max-w-xl text-base leading-7 text-muted sm:text-lg sm:leading-8">
+                I’m Latiff — a software developer focused on Angular, TypeScript, and building polished web experiences. I turn complex workflows into clear, reliable products.
+              </p>
+              <div class="mt-9 flex flex-wrap items-center gap-4">
+                <a class="inline-flex items-center gap-2 rounded-lg bg-accent px-5 py-3.5 text-sm font-semibold text-night transition hover:-translate-y-0.5 hover:bg-white" href="#contact">
+                  Start a conversation <span aria-hidden="true">↗</span>
+                </a>
+                <a class="inline-flex items-center gap-2 rounded-lg border border-line px-5 py-3.5 text-sm font-medium text-ink transition hover:border-muted" href="#experience">
+                  Explore my experience <span aria-hidden="true">↓</span>
+                </a>
+              </div>
+              <div class="mt-12 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs text-muted">
+                <span class="font-mono uppercase tracking-[0.16em]">Currently growing in</span>
+                <span class="h-4 w-px bg-line"></span>
+                <span>Cloud development</span>
+                <span class="size-1 rounded-full bg-line"></span>
+                <span>Data engineering</span>
+              </div>
+            </div>
+
+            <div class="reveal delay-[120ms] relative mx-auto w-full max-w-[440px] lg:ml-auto">
+              <div class="absolute -inset-4 rounded-[30px] border border-accent/10"></div>
+              <div class="glass relative overflow-hidden rounded-[24px] border border-white/10 p-6 shadow-2xl shadow-black/30 sm:p-8">
+                <div class="mb-9 flex items-center justify-between">
+                  <span class="font-mono text-xs tracking-wide text-muted">PROFILE / 2026</span>
+                  <span class="rounded-full border border-accent/20 bg-accent/10 px-2.5 py-1 font-mono text-[10px] text-accent">AVAILABLE FOR OPPORTUNITIES</span>
+                </div>
+                <div class="flex items-center gap-4">
+                  <div class="grid size-[58px] shrink-0 place-items-center rounded-2xl border border-accent/25 bg-accent/10 text-xl font-semibold text-accent">LM</div>
+                  <div>
+                    <h2 class="text-xl font-semibold tracking-tight">Latiff Mohammed</h2>
+                    <p class="mt-1 text-sm text-muted">Software Developer</p>
+                  </div>
+                </div>
+                <div class="my-7 h-px bg-line"></div>
+                <div class="space-y-5">
+                  <div class="flex items-start justify-between gap-5">
+                    <span class="text-sm text-muted">Experience</span>
+                    <span class="text-right text-sm font-medium">2+ years in software</span>
+                  </div>
+                  <div class="flex items-start justify-between gap-5">
+                    <span class="text-sm text-muted">Specialty</span>
+                    <span class="text-right text-sm font-medium">Frontend &amp; API testing</span>
+                  </div>
+                  <div class="flex items-start justify-between gap-5">
+                    <span class="text-sm text-muted">Based in</span>
+                    <span class="text-right text-sm font-medium">Udine, Italy · CET</span>
+                  </div>
+                </div>
+                <div class="my-7 h-px bg-line"></div>
+                <div class="flex flex-wrap gap-2">
+                  <span class="rounded-md border border-line bg-white/[0.03] px-2.5 py-1.5 font-mono text-[11px] text-muted">Angular</span>
+                  <span class="rounded-md border border-line bg-white/[0.03] px-2.5 py-1.5 font-mono text-[11px] text-muted">TypeScript</span>
+                  <span class="rounded-md border border-line bg-white/[0.03] px-2.5 py-1.5 font-mono text-[11px] text-muted">REST APIs</span>
+                  <span class="rounded-md border border-line bg-white/[0.03] px-2.5 py-1.5 font-mono text-[11px] text-muted">Cloud</span>
+                </div>
+                <div class="mt-6 flex items-center gap-3 border-t border-line pt-5">
+                  <span class="grid size-9 place-items-center rounded-lg bg-accent/10 font-mono text-sm text-accent">15+</span>
+                  <span class="text-xs leading-5 text-muted">responsive sites delivered to clients</span>
+                </div>
+                <div class="pointer-events-none absolute -bottom-28 -right-16 size-60 rounded-full bg-accent/5 blur-3xl"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="border-y border-line/80 bg-white/[0.015] px-5 py-20 sm:px-8 sm:py-24">
+        <div class="mx-auto grid max-w-6xl gap-10 md:grid-cols-[0.65fr_1.35fr] md:gap-20">
+          <div class="reveal">
+            <p class="font-mono text-xs uppercase tracking-[0.2em] text-accent">01 / About</p>
+            <h2 class="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">Practical by nature.<br>Curious by default.</h2>
+          </div>
+          <div class="reveal delay-[100ms] max-w-3xl text-base leading-8 text-muted sm:text-lg sm:leading-9">
+            <p>I have spent the last two years building and maintaining web applications for real teams and customers — from business travel dashboards to industrial software. My day-to-day work brings together accessible interfaces, maintainable Angular architecture, and careful testing of application behaviour and API endpoints.</p>
+            <p class="mt-5">In personal projects, I’ve created API endpoints myself. I use Postman environments and project-specific collections to organize requests and test endpoint behaviour.</p>
+            <p class="mt-5">With a Higher Technical Diploma in Cloud Development and recent training in software, data engineering, and analytics, I’m continuing to grow toward cloud-focused engineering. I value clear communication, thoughtful teamwork, and solutions that are as useful behind the scenes as they are on screen.</p>
+            <div class="mt-9 grid grid-cols-2 gap-3 sm:grid-cols-3">
+              <div class="rounded-xl border border-line bg-panel/70 p-4">
+                <p class="font-mono text-2xl font-medium text-accent">2+</p>
+                <p class="mt-1 text-xs text-muted">years in software</p>
+              </div>
+              <div class="rounded-xl border border-line bg-panel/70 p-4">
+                <p class="font-mono text-2xl font-medium text-accent">15+</p>
+                <p class="mt-1 text-xs text-muted">client websites built</p>
+              </div>
+              <div class="col-span-2 rounded-xl border border-line bg-panel/70 p-4 sm:col-span-1">
+                <p class="font-mono text-2xl font-medium text-accent">2024</p>
+                <p class="mt-1 text-xs text-muted">Higher Technical Diploma · Cloud Development</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="px-5 py-20 sm:px-8 sm:py-24">
+        <div class="mx-auto max-w-6xl">
+          <div class="reveal mb-12 flex flex-wrap items-end justify-between gap-5">
+            <div>
+              <p class="font-mono text-xs uppercase tracking-[0.2em] text-accent">02 / Experience</p>
+              <h2 class="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">Work that taught me a lot.</h2>
+            </div>
+            <p class="max-w-sm text-sm leading-6 text-muted">A few chapters across product teams, client work, and hands-on delivery.</p>
+          </div>
+          <div class="grid gap-4 lg:grid-cols-2">
+            <article class="reveal rounded-2xl border border-line bg-panel/65 p-6 transition hover:border-accent/30 sm:p-7">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="font-mono text-xs text-accent">APR 2024 — MAY 2026</p>
+                  <h3 class="mt-3 text-xl font-semibold">Software Developer</h3>
+                  <p class="mt-1 text-sm text-muted">Aragon Engineering · Spilimbergo, Italy</p>
+                </div>
+                <span class="grid size-10 shrink-0 place-items-center rounded-xl border border-line bg-white/[0.03] font-mono text-sm text-muted">01</span>
+              </div>
+              <p class="mt-6 text-sm leading-7 text-muted">Built and maintained web apps for industrial and business clients. Managed application state using NGXS, and tested REST API endpoints and application behaviour with Postman and database tools.</p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">Angular</span>
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">TypeScript</span>
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">NGXS</span>
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">REST APIs</span>
+              </div>
+            </article>
+            <article class="reveal rounded-2xl border border-line bg-panel/65 p-6 transition hover:border-accent/30 sm:p-7">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="font-mono text-xs text-accent">JUN 2023 — AUG 2023</p>
+                  <h3 class="mt-3 text-xl font-semibold">Frontend Developer</h3>
+                  <p class="mt-1 text-sm text-muted">BizAway · Spilimbergo, Italy</p>
+                </div>
+                <span class="grid size-10 shrink-0 place-items-center rounded-xl border border-line bg-white/[0.03] font-mono text-sm text-muted">02</span>
+              </div>
+              <p class="mt-6 text-sm leading-7 text-muted">Developed production features for a business travel platform, including a responsive dashboard translated from Figma designs. Collaborated with developers using Git, Bitbucket, and code reviews.</p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">Angular</span>
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">Tailwind CSS</span>
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">Figma</span>
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">Bitbucket</span>
+              </div>
+            </article>
+            <article class="reveal rounded-2xl border border-line bg-panel/65 p-6 transition hover:border-accent/30 sm:p-7">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="font-mono text-xs text-accent">APR 2019 — JUL 2019</p>
+                  <h3 class="mt-3 text-xl font-semibold">Web Designer</h3>
+                  <p class="mt-1 text-sm text-muted">PopCom Studios · Italy</p>
+                </div>
+                <span class="grid size-10 shrink-0 place-items-center rounded-xl border border-line bg-white/[0.03] font-mono text-sm text-muted">03</span>
+              </div>
+              <p class="mt-6 text-sm leading-7 text-muted">Created more than 15 responsive websites for clients, turning design mockups and client requirements into polished, working pages. Partnered with designers and refined work from feedback.</p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">HTML</span>
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">CSS</span>
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">JavaScript</span>
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">Responsive design</span>
+              </div>
+            </article>
+            <article class="reveal flex flex-col justify-between rounded-2xl border border-line bg-panel/65 p-6 transition hover:border-accent/30 sm:p-7">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="font-mono text-xs text-accent">LEARNING &amp; BUILDING</p>
+                  <h3 class="mt-3 text-xl font-semibold">Cloud &amp; Data Development</h3>
+                  <p class="mt-1 text-sm text-muted">Ongoing professional development</p>
+                </div>
+                <span class="grid size-10 shrink-0 place-items-center rounded-xl border border-line bg-white/[0.03] font-mono text-sm text-muted">04</span>
+              </div>
+              <p class="mt-6 text-sm leading-7 text-muted">A Higher Technical Diploma in Cloud Development, alongside recent training in software and data engineering and data analysis. Building foundations across SQL, Python, Microsoft Fabric, and Dataverse.</p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">Cloud development</span>
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">SQL</span>
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">Python basics</span>
+                <span class="rounded-md bg-white/[0.04] px-2.5 py-1.5 font-mono text-[10px] text-muted">Data engineering</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="border-y border-line/80 bg-white/[0.015] px-5 py-20 sm:px-8 sm:py-24">
+        <div class="mx-auto max-w-6xl">
+          <div class="reveal mb-11">
+            <p class="font-mono text-xs uppercase tracking-[0.2em] text-accent">03 / Toolkit</p>
+            <h2 class="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">The tools behind the work.</h2>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="reveal rounded-2xl border border-line bg-panel/65 p-5">
+              <p class="font-mono text-xs uppercase tracking-wider text-accent">Frontend</p>
+              <h3 class="mt-3 text-base font-semibold">Interfaces &amp; experience</h3>
+              <p class="mt-3 text-sm leading-7 text-muted">Angular, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, responsive design</p>
+            </div>
+            <div class="reveal delay-[70ms] rounded-2xl border border-line bg-panel/65 p-5">
+              <p class="font-mono text-xs uppercase tracking-wider text-accent">Backend &amp; APIs</p>
+              <h3 class="mt-3 text-base font-semibold">API development &amp; testing</h3>
+              <p class="mt-3 text-sm leading-7 text-muted">Creating endpoints for personal projects; Postman environments and collections; Node.js, application state, database tools</p>
+            </div>
+            <div class="reveal delay-[140ms] rounded-2xl border border-line bg-panel/65 p-5">
+              <p class="font-mono text-xs uppercase tracking-wider text-accent">Cloud &amp; data</p>
+              <h3 class="mt-3 text-base font-semibold">Growing new strengths</h3>
+              <p class="mt-3 text-sm leading-7 text-muted">Cloud development, SQL, Excel, Microsoft Fabric fundamentals, Dataverse fundamentals, Python basics</p>
+            </div>
+            <div class="reveal delay-[210ms] rounded-2xl border border-line bg-panel/65 p-5">
+              <p class="font-mono text-xs uppercase tracking-wider text-accent">How I work</p>
+              <h3 class="mt-3 text-base font-semibold">Teamwork &amp; delivery</h3>
+              <p class="mt-3 text-sm leading-7 text-muted">Git, GitHub, Bitbucket, Linux, Agile, Scrum, code reviews, Jira, Trello</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="px-5 py-20 sm:px-8 sm:py-28">
+        <div class="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <div class="reveal">
+            <p class="font-mono text-xs uppercase tracking-[0.2em] text-accent">04 / Get in touch</p>
+            <h2 class="mt-4 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">Have a good one<br>in mind?</h2>
+            <p class="mt-5 max-w-md text-base leading-7 text-muted">Whether it’s a role, a project, or just a question — tell me a little about it. I’ll get back to you by email.</p>
+            <a class="mt-8 inline-flex items-center gap-3 text-sm text-ink transition hover:text-accent" href="mailto:latiffmohammed93@gmail.com">
+              <span class="grid size-10 place-items-center rounded-xl border border-line bg-panel text-accent" aria-hidden="true">↗</span>
+              <span><span class="block text-xs text-muted">Or email me directly</span><span class="mt-1 block">latiffmohammed93@gmail.com</span></span>
+            </a>
+            <div class="mt-8 flex gap-3">
+              <a class="rounded-lg border border-line px-4 py-2.5 text-sm text-muted transition hover:border-accent/40 hover:text-ink" href="https://www.linkedin.com/in/latiffmohammed" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            </div>
+          </div>
+          <form id="contact-form" class="reveal rounded-2xl border border-line bg-panel/70 p-5 shadow-2xl shadow-black/20 sm:p-8" novalidate>
+            <div class="grid gap-5 sm:grid-cols-2">
+              <div class="sm:col-span-2">
+                <label class="mb-2 block text-sm font-medium" for="fullName">Full name <span class="text-accent">*</span></label>
+                <input class="w-full rounded-lg border border-line bg-night/80 px-4 py-3 text-sm text-ink outline-none transition placeholder:text-muted/60 focus:border-accent/60 focus:ring-2 focus:ring-accent/10" id="fullName" name="fullName" type="text" autocomplete="name" maxlength="100" required placeholder="Your name">
+              </div>
+              <div class="sm:col-span-2">
+                <label class="mb-2 block text-sm font-medium" for="email">Email address <span class="text-accent">*</span></label>
+                <input class="w-full rounded-lg border border-line bg-night/80 px-4 py-3 text-sm text-ink outline-none transition placeholder:text-muted/60 focus:border-accent/60 focus:ring-2 focus:ring-accent/10" id="email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@company.com">
+              </div>
+              <div class="sm:col-span-2">
+                <label class="mb-2 block text-sm font-medium" for="message">How can I help? <span class="text-accent">*</span></label>
+                <textarea class="min-h-36 w-full resize-y rounded-lg border border-line bg-night/80 px-4 py-3 text-sm leading-6 text-ink outline-none transition placeholder:text-muted/60 focus:border-accent/60 focus:ring-2 focus:ring-accent/10" id="message" name="message" maxlength="5000" required placeholder="A few details about your project or question..."></textarea>
+              </div>
+            </div>
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-4">
+              <p class="max-w-xs text-xs leading-5 text-muted">Your email is only used so I can reply. Your message is delivered directly to my inbox.</p>
+              <button id="submit-button" class="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-night transition hover:bg-white disabled:cursor-not-allowed disabled:opacity-60" type="submit">
+                <span id="submit-label">Send message</span>
+                <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </button>
+            </div>
+            <p id="form-status" class="mt-4 min-h-5 text-sm" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-line px-5 py-7 sm:px-8">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 text-xs text-muted">
+        <p>© <span id="year"></span> Latiff Mohammed. Built with care.</p>
+        <a class="transition hover:text-accent" href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>

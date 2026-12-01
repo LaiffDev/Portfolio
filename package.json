@@ -1,0 +1,27 @@
+{
+  "name": "latiff-mohammed-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Developer portfolio with a secure Node.js contact form",
+  "main": "server.js",
+  "scripts": {
+    "build": "tailwindcss -i ./src/styles.css -o ./public/styles.css --minify",
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "nodemailer": "^10.6.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "tailwindcss": "^4.1.11"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
