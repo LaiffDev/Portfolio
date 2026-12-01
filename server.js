@@ -180,7 +180,7 @@ if (require.main === module) {
     if (!Number.isInteger(port) || port < 1 || port > 65535) {
       throw new Error("PORT must be a valid port number.");
     }
-    app.listen(port, () => {
+    app.listen(port || 3000, () => {
       console.log(`Portfolio available at http://localhost:${port}`);
     });
   } catch (error) {

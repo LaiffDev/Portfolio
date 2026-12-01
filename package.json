@@ -5,7 +5,7 @@
   "description": "Developer portfolio with a secure Node.js contact form",
   "main": "server.js",
   "scripts": {
-    "build": "tailwindcss -i ./src/styles.css -o ./output.css --minify",
+    "build": "npx @tailwindcss/cli -i ./src/styles.css -o ./output.css --minify",
     "start": "node server.js",
     "dev": "node --watch server.js",
     "test": "node --test"
